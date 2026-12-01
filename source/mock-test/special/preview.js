@@ -233,7 +233,7 @@
   const updates = setInterval(refreshHighlights, 12000);
   window.addEventListener('pagehide', event => { if (!event.persisted) clearInterval(updates); });
   W.loadCatalog().then(data => {
-    sets = data.sets;
+    sets = W.selectableSets(data);
     W.choose(el('set'), sets.map(set => ({id: set.id, label: set.title})), W.params.get('set'));
     el('set').disabled = !sets.length;
     return loadSet();

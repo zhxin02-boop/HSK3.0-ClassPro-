@@ -42,7 +42,7 @@
       return node('p', (reference ? '参考句：' : '答案：') + value, 'preview-key');
     }
 
-    function choices(question, options, lettersOnly) {
+    function choices(question, options, lettersOnly, repeatPassage = true) {
       const field = node('fieldset', null, 'question');
       field.dataset.question = question.number;
       field.append(node('legend', '第' + question.number + '题'));
@@ -70,7 +70,7 @@
       const lines = transcript?.[question.id];
       if (preview && lines) {
         const text = node('div', null, 'preview-transcript');
-        lines.forEach(line => text.append(node('p', line)));
+        (repeatPassage ? lines : lines.slice(-1)).forEach(line => text.append(node('p', line)));
         field.append(text);
       }
       if (preview) field.append(keyLine(question.answer));
@@ -106,7 +106,14 @@
           const sample = listening.examples[index === 1 ? 'dialogue' : 'monologue'];
           const text = Object.entries(sample.options).map(([key, value]) => key + ' ' + value).join('　');
           section.append(example(text, sample.answer));
-          items.forEach(q => section.append(choices(q, q.options, false)));
+          let previousMaterial;
+          for (const q of items) {
+            const shared = q.sharedMaterialId;
+            const firstQuestion = shared && previousMaterial !== shared;
+            if (firstQuestion) section.append(node('p', '第29、30题共用一段独白。', 'help'));
+            section.append(choices(q, q.options, false, !shared || firstQuestion));
+            previousMaterial = shared;
+          }
         }
         parent.append(section);
       });

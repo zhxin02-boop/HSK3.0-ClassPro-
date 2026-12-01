@@ -20,7 +20,7 @@
         const key = localStorage.key(i);
         if (!key?.startsWith(prefix)) continue;
         const [set, run = ''] = key.slice(prefix.length).split(':');
-        if (!/^HSK3-W[1-3]-SP0[1-5]$/.test(set)) continue;
+        if (!W.weekForSet(set)) continue;
         const saved = JSON.parse(localStorage.getItem(key));
         const classroom = Boolean(run && run !== 'past');
         const identity = JSON.stringify([set, saved?.groupId || key]);

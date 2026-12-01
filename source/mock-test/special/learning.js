@@ -320,7 +320,7 @@
   function mediaFor(set) {
     const week = W.weekForSet(set) || W.week;
     if (!assets.has(week)) {
-      const pending = Promise.allSettled(['teacher-audio.json', 'audio-cues.json'].map(file => W.json(W.asset(file, week))))
+      const pending = Promise.allSettled(['teacher-audio.json', 'audio-cues.json'].map(file => W.json(W.asset(file, week), {cache: 'no-cache'})))
         .then(outcomes => {
           if (outcomes.some(result => result.status === 'rejected')) assets.delete(week);
           return outcomes.map(result => result.status === 'fulfilled' ? result.value : {});

@@ -4,12 +4,13 @@
   const lesson = 'HSK3-L01';
   const weeks = {
     1: {name: '第一周', range: '第1–6课'},
-    2: {name: '第二周', range: '第7–12课'}
+    2: {name: '第二周', range: '第7–12课'},
+    3: {name: '第三周', range: '第13–18课'}
   };
   const params = new URLSearchParams(location.search);
 
   function weekForSet(set) {
-    const match = typeof set === 'string' && set.match(/^HSK3-W([1-9])-SP0[1-5]$/);
+    const match = typeof set === 'string' && set.match(/^HSK3-W([1-9])-SP0[1-5](?:-R\d+)?$/);
     return match && weeks[match[1]] ? Number(match[1]) : null;
   }
 
@@ -54,7 +55,7 @@
   const catalogs = new Map();
   function loadCatalog(number = week) {
     if (!catalogs.has(number)) {
-      const pending = json(asset('catalog.json', number)).then(payload => {
+      const pending = json(asset('catalog.json', number), {cache: 'no-cache'}).then(payload => {
         if (!Array.isArray(payload.sets) || !payload.sets.every(set => weekForSet(set.id) === number)) {
           throw new Error('Invalid practice catalog');
         }
@@ -68,9 +69,15 @@
     return catalogs.get(number);
   }
 
+  function selectableSets(catalog) {
+    const linkedArchive = (catalog.archivedSets || []).find(set => set.id === params.get('set'));
+    return linkedArchive ? [...catalog.sets, linkedArchive] : catalog.sets;
+  }
+
   async function loadCatalogs() {
     const outcomes = await Promise.allSettled(Object.keys(weeks).map(number => loadCatalog(Number(number))));
-    const sets = outcomes.flatMap(result => result.status === 'fulfilled' ? result.value.sets : []);
+    const sets = outcomes.flatMap(result => result.status === 'fulfilled'
+      ? [...result.value.sets, ...(result.value.archivedSets || [])] : []);
     return {sets, partial: outcomes.some(result => result.status === 'rejected')};
   }
   function timeout(ms) {
@@ -166,5 +173,5 @@
 
   setupWeekNavigation();
   window.SpecialWeek = {lesson, params, context, classes, initialClass, week, weekForSet, el, node, choose, notice,
-    asset, json, loadCatalog, loadCatalogs, setRoster, scopeFor, getRecords, setStudentLink, timeout};
+    asset, json, loadCatalog, loadCatalogs, selectableSets, setRoster, scopeFor, getRecords, setStudentLink, timeout};
 })();
