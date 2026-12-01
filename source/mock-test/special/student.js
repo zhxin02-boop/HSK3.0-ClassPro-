@@ -545,8 +545,8 @@
     });
   }
   W.loadCatalog().then(data => {
-    state.catalog = data.sets;
-    W.choose(el('set'), data.sets.map(set => ({id: set.id, label: set.title})), W.params.get('set'));
+    state.catalog = W.selectableSets(data);
+    W.choose(el('set'), state.catalog.map(set => ({id: set.id, label: set.title})), W.params.get('set'));
     alignSet();
     checkEntry();
     maybeOpenReport();

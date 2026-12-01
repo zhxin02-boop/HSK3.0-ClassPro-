@@ -233,7 +233,7 @@
 
   W.choose(el('class'), W.classes.map(item => ({id: item.id, label: item.name})), W.initialClass?.id);
   W.loadCatalog().then(data => {
-    state.sets = data.sets;
+    state.sets = [...data.sets, ...(data.archivedSets || [])];
     W.choose(el('set'), state.sets.map(set => ({id: set.id, label: set.title})), W.params.get('set'));
     el('share').disabled = false;
     loadResults();
