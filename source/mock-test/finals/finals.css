@@ -1,0 +1,51 @@
+.site-header .back {
+  font-size: .9rem;
+  font-weight: 600;
+  text-align: right;
+}
+
+.papers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: 1rem;
+}
+
+.paper {
+  display: grid;
+  gap: 1rem;
+}
+
+.paper:target {
+  border-color: #235b43;
+}
+
+.paper .button {
+  justify-self: start;
+}
+
+.paper h3 span,
+.paper .help {
+  font-size: .875rem;
+  font-weight: normal;
+  color: #475c50;
+}
+
+.paper h3 span {
+  margin-inline-start: .35rem;
+}
+
+.paper audio {
+  display: block;
+  width: 100%;
+  margin-top: .5rem;
+}
+
+.paper .help {
+  margin: .45rem 0;
+}
+
+.media-download {
+  color: #235b43;
+  font-size: .875rem;
+  text-underline-offset: .16em;
+}
