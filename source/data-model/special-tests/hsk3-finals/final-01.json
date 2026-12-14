@@ -1,0 +1,954 @@
+{
+  "id": "HSK3-FINAL-01",
+  "title": "考前模拟卷第 1 套",
+  "listening": {
+    "audioParts": [
+      {
+        "part": 1,
+        "file": "assets/audio/final-01-p1.mp3",
+        "durationSeconds": 334.46
+      },
+      {
+        "part": 2,
+        "file": "assets/audio/final-01-p2.mp3",
+        "durationSeconds": 438.5
+      },
+      {
+        "part": 3,
+        "file": "assets/audio/final-01-p3.mp3",
+        "durationSeconds": 464.15
+      }
+    ],
+    "pictureGroups": {
+      "A": {
+        "pictures": {
+          "A": {
+            "image": "assets/images/final-01-01.jpg"
+          },
+          "B": {
+            "image": "assets/images/final-01-02.jpg"
+          },
+          "C": {
+            "image": "assets/images/final-01-03.jpg"
+          },
+          "D": {
+            "image": "assets/images/final-01-04.jpg"
+          },
+          "E": {
+            "image": "assets/images/final-01-05.jpg"
+          },
+          "F": {
+            "image": "assets/images/final-01-06.jpg"
+          }
+        }
+      },
+      "B": {
+        "pictures": {
+          "A": {
+            "image": "assets/images/final-01-07.jpg"
+          },
+          "B": {
+            "image": "assets/images/final-01-08.jpg"
+          },
+          "C": {
+            "image": "assets/images/final-01-09.jpg"
+          },
+          "D": {
+            "image": "assets/images/final-01-10.jpg"
+          },
+          "E": {
+            "image": "assets/images/final-01-11.jpg"
+          }
+        }
+      }
+    },
+    "examples": {
+      "picture": {
+        "answer": "B",
+        "pictureGroup": "A"
+      }
+    },
+    "items": [
+      {
+        "id": "HSK3-FINAL-01-L-01",
+        "number": 1,
+        "type": "listeningPictureMatch",
+        "points": 1,
+        "answer": "C",
+        "part": "pic",
+        "pictureGroup": "A"
+      },
+      {
+        "id": "HSK3-FINAL-01-L-02",
+        "number": 2,
+        "type": "listeningPictureMatch",
+        "points": 1,
+        "answer": "F",
+        "part": "pic",
+        "pictureGroup": "A"
+      },
+      {
+        "id": "HSK3-FINAL-01-L-03",
+        "number": 3,
+        "type": "listeningPictureMatch",
+        "points": 1,
+        "answer": "E",
+        "part": "pic",
+        "pictureGroup": "A"
+      },
+      {
+        "id": "HSK3-FINAL-01-L-04",
+        "number": 4,
+        "type": "listeningPictureMatch",
+        "points": 1,
+        "answer": "A",
+        "part": "pic",
+        "pictureGroup": "A"
+      },
+      {
+        "id": "HSK3-FINAL-01-L-05",
+        "number": 5,
+        "type": "listeningPictureMatch",
+        "points": 1,
+        "answer": "D",
+        "part": "pic",
+        "pictureGroup": "A"
+      },
+      {
+        "id": "HSK3-FINAL-01-L-06",
+        "number": 6,
+        "type": "listeningPictureMatch",
+        "points": 1,
+        "answer": "C",
+        "part": "pic",
+        "pictureGroup": "B"
+      },
+      {
+        "id": "HSK3-FINAL-01-L-07",
+        "number": 7,
+        "type": "listeningPictureMatch",
+        "points": 1,
+        "answer": "E",
+        "part": "pic",
+        "pictureGroup": "B"
+      },
+      {
+        "id": "HSK3-FINAL-01-L-08",
+        "number": 8,
+        "type": "listeningPictureMatch",
+        "points": 1,
+        "answer": "D",
+        "part": "pic",
+        "pictureGroup": "B"
+      },
+      {
+        "id": "HSK3-FINAL-01-L-09",
+        "number": 9,
+        "type": "listeningPictureMatch",
+        "points": 1,
+        "answer": "A",
+        "part": "pic",
+        "pictureGroup": "B"
+      },
+      {
+        "id": "HSK3-FINAL-01-L-10",
+        "number": 10,
+        "type": "listeningPictureMatch",
+        "points": 1,
+        "answer": "B",
+        "part": "pic",
+        "pictureGroup": "B"
+      },
+      {
+        "id": "HSK3-FINAL-01-L-11",
+        "number": 11,
+        "type": "listeningDialogueChoice",
+        "points": 1,
+        "answer": "B",
+        "part": "short",
+        "options": {
+          "A": "午饭后",
+          "B": "晚饭后",
+          "C": "早饭后"
+        }
+      },
+      {
+        "id": "HSK3-FINAL-01-L-12",
+        "number": 12,
+        "type": "listeningDialogueChoice",
+        "points": 1,
+        "answer": "C",
+        "part": "short",
+        "options": {
+          "A": "第十五页",
+          "B": "第十三页",
+          "C": "第十二页"
+        }
+      },
+      {
+        "id": "HSK3-FINAL-01-L-13",
+        "number": 13,
+        "type": "listeningDialogueChoice",
+        "points": 1,
+        "answer": "A",
+        "part": "short",
+        "options": {
+          "A": "在椅子上",
+          "B": "在门后面",
+          "C": "在桌子上"
+        }
+      },
+      {
+        "id": "HSK3-FINAL-01-L-14",
+        "number": 14,
+        "type": "listeningDialogueChoice",
+        "points": 1,
+        "answer": "B",
+        "part": "short",
+        "options": {
+          "A": "在网上办卡",
+          "B": "打一个电话",
+          "C": "去银行问问"
+        }
+      },
+      {
+        "id": "HSK3-FINAL-01-L-15",
+        "number": 15,
+        "type": "listeningDialogueChoice",
+        "points": 1,
+        "answer": "A",
+        "part": "short",
+        "options": {
+          "A": "叔叔家",
+          "B": "饭店里",
+          "C": "说话人家"
+        }
+      },
+      {
+        "id": "HSK3-FINAL-01-L-16",
+        "number": 16,
+        "type": "listeningDialogueChoice",
+        "points": 1,
+        "answer": "C",
+        "part": "long",
+        "options": {
+          "A": "坐地铁去",
+          "B": "坐公交车去",
+          "C": "打车去"
+        }
+      },
+      {
+        "id": "HSK3-FINAL-01-L-17",
+        "number": 17,
+        "type": "listeningDialogueChoice",
+        "points": 1,
+        "answer": "B",
+        "part": "long",
+        "options": {
+          "A": "在新店里",
+          "B": "在办公室",
+          "C": "在旧店里"
+        }
+      },
+      {
+        "id": "HSK3-FINAL-01-L-18",
+        "number": 18,
+        "type": "listeningDialogueChoice",
+        "points": 1,
+        "answer": "C",
+        "part": "long",
+        "options": {
+          "A": "教室外",
+          "B": "教室里",
+          "C": "体育馆"
+        }
+      },
+      {
+        "id": "HSK3-FINAL-01-L-19",
+        "number": 19,
+        "type": "listeningDialogueChoice",
+        "points": 1,
+        "answer": "C",
+        "part": "long",
+        "options": {
+          "A": "在手机上买",
+          "B": "在电影院买",
+          "C": "从朋友那儿拿"
+        }
+      },
+      {
+        "id": "HSK3-FINAL-01-L-20",
+        "number": 20,
+        "type": "listeningDialogueChoice",
+        "points": 1,
+        "answer": "A",
+        "part": "long",
+        "options": {
+          "A": "红色的",
+          "B": "黑色的",
+          "C": "蓝色的"
+        }
+      },
+      {
+        "id": "HSK3-FINAL-01-L-21",
+        "number": 21,
+        "type": "listeningMonologueChoice",
+        "points": 1,
+        "answer": "B",
+        "part": "monologue",
+        "options": {
+          "A": "做了晚饭",
+          "B": "洗了水果",
+          "C": "洗了碗"
+        }
+      },
+      {
+        "id": "HSK3-FINAL-01-L-22",
+        "number": 22,
+        "type": "listeningMonologueChoice",
+        "points": 1,
+        "answer": "C",
+        "part": "monologue",
+        "options": {
+          "A": "问其他同学",
+          "B": "把问题写在本上",
+          "C": "查不认识的字"
+        }
+      },
+      {
+        "id": "HSK3-FINAL-01-L-23",
+        "number": 23,
+        "type": "listeningMonologueChoice",
+        "points": 1,
+        "answer": "A",
+        "part": "monologue",
+        "options": {
+          "A": "冬天",
+          "B": "秋天",
+          "C": "春天"
+        }
+      },
+      {
+        "id": "HSK3-FINAL-01-L-24",
+        "number": 24,
+        "type": "listeningMonologueChoice",
+        "points": 1,
+        "answer": "C",
+        "part": "monologue",
+        "options": {
+          "A": "上海",
+          "B": "西安",
+          "C": "北京"
+        }
+      },
+      {
+        "id": "HSK3-FINAL-01-L-25",
+        "number": 25,
+        "type": "listeningMonologueChoice",
+        "points": 1,
+        "answer": "A",
+        "part": "monologue",
+        "options": {
+          "A": "北门外的店",
+          "B": "原来住的地方",
+          "C": "小区南门外"
+        }
+      },
+      {
+        "id": "HSK3-FINAL-01-L-26",
+        "number": 26,
+        "type": "listeningMonologueChoice",
+        "points": 1,
+        "answer": "B",
+        "part": "monologue",
+        "options": {
+          "A": "请妈妈回答",
+          "B": "自己想一想",
+          "C": "和妈妈一起看"
+        }
+      },
+      {
+        "id": "HSK3-FINAL-01-L-27",
+        "number": 27,
+        "type": "listeningMonologueChoice",
+        "points": 1,
+        "answer": "B",
+        "part": "monologue",
+        "options": {
+          "A": "等哥哥来接她",
+          "B": "等小周一起走",
+          "C": "等车来接小周"
+        }
+      },
+      {
+        "id": "HSK3-FINAL-01-L-28",
+        "number": 28,
+        "type": "listeningMonologueChoice",
+        "points": 1,
+        "answer": "A",
+        "part": "monologue",
+        "options": {
+          "A": "买菜",
+          "B": "买衣服",
+          "C": "买车票"
+        }
+      },
+      {
+        "id": "HSK3-FINAL-01-L-29",
+        "number": 29,
+        "type": "listeningMonologueChoice",
+        "points": 1,
+        "answer": "B",
+        "part": "monologue",
+        "options": {
+          "A": "周二下午",
+          "B": "周二上午",
+          "C": "周一上午"
+        },
+        "sharedMaterialId": "HSK3-FINAL-01-L-T29"
+      },
+      {
+        "id": "HSK3-FINAL-01-L-30",
+        "number": 30,
+        "type": "listeningMonologueChoice",
+        "points": 1,
+        "answer": "C",
+        "part": "monologue",
+        "options": {
+          "A": "请他吃了一顿饭",
+          "B": "给他买了一本书",
+          "C": "给他写了一张卡"
+        },
+        "sharedMaterialId": "HSK3-FINAL-01-L-T29"
+      }
+    ]
+  },
+  "reading": {
+    "materials": {
+      "HSK3-FINAL-01-R-M31": {
+        "options": {
+          "A": "还没发，我还要再检查一下照片的大小。",
+          "B": "有，您要小碗还是大碗？我去帮您拿。",
+          "C": "还没，我准备拿给在车站工作的人。",
+          "D": "因为这个箱子只收没有用过的纸。",
+          "E": "那是我弟弟，表哥穿的是旁边那件蓝衣服。",
+          "F": "在学校北门外，新开了一家小店。"
+        }
+      },
+      "HSK3-FINAL-01-R-M36": {
+        "options": {
+          "A": "他说这几天不用吃药，先别跑步就行。",
+          "B": "不是，这车去北站。去南站要到对面坐。",
+          "C": "晚上七点，在三楼最小的那个房间。",
+          "D": "她以前是老师，去年才到医院来上班。",
+          "E": "先听句子，最后听短文，再选对的。"
+        }
+      },
+      "HSK3-FINAL-01-R-M41": {
+        "options": {
+          "A": "空调",
+          "B": "封",
+          "C": "检查",
+          "D": "遍",
+          "E": "最好",
+          "F": "合适"
+        }
+      },
+      "HSK3-FINAL-01-R-M46": {
+        "options": {
+          "A": "节",
+          "B": "干净",
+          "C": "或者",
+          "D": "辆",
+          "E": "出发",
+          "F": "一块儿"
+        }
+      },
+      "HSK3-FINAL-01-R-T57": {
+        "passage": "我小时候住在爷爷奶奶家。爸爸妈妈在外地工作，只能周末给我打电话。有一次，叔叔从外地回来，带来一本爸爸送给我的书。爸爸让我读完后在电话里讲给他听。我第一次讲得不清楚，就把书里的故事画在纸上，再看着这些画讲。讲了几次，我就不紧张了。"
+      },
+      "HSK3-FINAL-01-R-T59": {
+        "passage": "我们小区的路上以前常有人放用过的纸和瓶子。今年春天，楼下多了两个箱子，右边的放纸，左边的放瓶子。刚开始，有人不知道该往哪儿放，住在一楼的张阿姨就下来教大家。后来，大家都知道怎么放了。为了让大家出门时用着方便，小区又把两个箱子放到了北门边。"
+      }
+    },
+    "examples": {
+      "31": {
+        "materialId": "HSK3-FINAL-01-R-M31",
+        "prompt": "你这次剪头发在哪儿剪的？",
+        "answer": "F"
+      },
+      "41": {
+        "materialId": "HSK3-FINAL-01-R-M41",
+        "prompt": "小王没听清最后一句，请老师再读一（遍）。",
+        "answer": "D"
+      },
+      "46": {
+        "materialId": "HSK3-FINAL-01-R-M46",
+        "prompt": "A：现在走吗，还是吃了早饭再走？　B：再等十分钟，大家都到了就（出发）。",
+        "answer": "E"
+      }
+    },
+    "items": [
+      {
+        "id": "HSK3-FINAL-01-R-31",
+        "number": 31,
+        "type": "sentenceMatch",
+        "points": 1,
+        "answer": "E",
+        "materialId": "HSK3-FINAL-01-R-M31",
+        "prompt": "照片上穿黑衬衫的人就是你表哥吗？",
+        "answerText": "那是我弟弟，表哥穿的是旁边那件蓝衣服。"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-32",
+        "number": 32,
+        "type": "sentenceMatch",
+        "points": 1,
+        "answer": "D",
+        "materialId": "HSK3-FINAL-01-R-M31",
+        "prompt": "为什么这里不让把用过的纸扔进这个箱子？",
+        "answerText": "因为这个箱子只收没有用过的纸。"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-33",
+        "number": 33,
+        "type": "sentenceMatch",
+        "points": 1,
+        "answer": "C",
+        "materialId": "HSK3-FINAL-01-R-M31",
+        "prompt": "你找到的那张卡已经还给别人了吗？",
+        "answerText": "还没，我准备拿给在车站工作的人。"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-34",
+        "number": 34,
+        "type": "sentenceMatch",
+        "points": 1,
+        "answer": "A",
+        "materialId": "HSK3-FINAL-01-R-M31",
+        "prompt": "开会时要看的照片，你发给经理了吗？",
+        "answerText": "还没发，我还要再检查一下照片的大小。"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-35",
+        "number": 35,
+        "type": "sentenceMatch",
+        "points": 1,
+        "answer": "B",
+        "materialId": "HSK3-FINAL-01-R-M31",
+        "prompt": "我想吃鸡蛋面，你们这里有吗？",
+        "answerText": "有，您要小碗还是大碗？我去帮您拿。"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-36",
+        "number": 36,
+        "type": "sentenceMatch",
+        "points": 1,
+        "answer": "D",
+        "materialId": "HSK3-FINAL-01-R-M36",
+        "prompt": "你姐姐以前就在医院工作吗？",
+        "answerText": "她以前是老师，去年才到医院来上班。"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-37",
+        "number": 37,
+        "type": "sentenceMatch",
+        "points": 1,
+        "answer": "B",
+        "materialId": "HSK3-FINAL-01-R-M36",
+        "prompt": "去南站的公交车是在这儿等吗？",
+        "answerText": "不是，这车去北站。去南站要到对面坐。"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-38",
+        "number": 38,
+        "type": "sentenceMatch",
+        "points": 1,
+        "answer": "E",
+        "materialId": "HSK3-FINAL-01-R-M36",
+        "prompt": "老师，这次考试最后是听句子还是听短文？",
+        "answerText": "先听句子，最后听短文，再选对的。"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-39",
+        "number": 39,
+        "type": "sentenceMatch",
+        "points": 1,
+        "answer": "C",
+        "materialId": "HSK3-FINAL-01-R-M36",
+        "prompt": "你买的那两张电影票是几点的？",
+        "answerText": "晚上七点，在三楼最小的那个房间。"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-40",
+        "number": 40,
+        "type": "sentenceMatch",
+        "points": 1,
+        "answer": "A",
+        "materialId": "HSK3-FINAL-01-R-M36",
+        "prompt": "你的腿还疼吗？医生怎么说的？",
+        "answerText": "他说这几天不用吃药，先别跑步就行。"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-41",
+        "number": 41,
+        "type": "wordBank",
+        "points": 1,
+        "answer": "F",
+        "materialId": "HSK3-FINAL-01-R-M41",
+        "prompt": "这件衬衫不大也不小，我穿着很（　）。",
+        "answerText": "合适"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-42",
+        "number": 42,
+        "type": "wordBank",
+        "points": 1,
+        "answer": "C",
+        "materialId": "HSK3-FINAL-01-R-M41",
+        "prompt": "交作业以前，我会（　）一下每道题的答案。",
+        "answerText": "检查"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-43",
+        "number": 43,
+        "type": "wordBank",
+        "points": 1,
+        "answer": "B",
+        "materialId": "HSK3-FINAL-01-R-M41",
+        "prompt": "爸爸收到一（　）信，是在外地工作的姐姐写的。",
+        "answerText": "封"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-44",
+        "number": 44,
+        "type": "wordBank",
+        "points": 1,
+        "answer": "E",
+        "materialId": "HSK3-FINAL-01-R-M41",
+        "prompt": "你这两天一直发烧，（　）今天就去医院看看。",
+        "answerText": "最好"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-45",
+        "number": 45,
+        "type": "wordBank",
+        "points": 1,
+        "answer": "A",
+        "materialId": "HSK3-FINAL-01-R-M41",
+        "prompt": "办公室太热，刘经理走进来就把（　）打开了。",
+        "answerText": "空调"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-46",
+        "number": 46,
+        "type": "wordBank",
+        "points": 1,
+        "answer": "A",
+        "materialId": "HSK3-FINAL-01-R-M46",
+        "prompt": "A：今天一共有几次汉语课？／B：上午两（　），下午只有音乐课。",
+        "answerText": "节"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-47",
+        "number": 47,
+        "type": "wordBank",
+        "points": 1,
+        "answer": "B",
+        "materialId": "HSK3-FINAL-01-R-M46",
+        "prompt": "A：这把椅子能坐吗？我穿的是白裤子。／B：我刚洗过，很（　），你坐吧。",
+        "answerText": "干净"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-48",
+        "number": 48,
+        "type": "wordBank",
+        "points": 1,
+        "answer": "C",
+        "materialId": "HSK3-FINAL-01-R-M46",
+        "prompt": "A：这家店只让人在电脑上买票吗？／B：用手机（　）电脑都行。你用起来方便就好。",
+        "answerText": "或者"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-49",
+        "number": 49,
+        "type": "wordBank",
+        "points": 1,
+        "answer": "D",
+        "materialId": "HSK3-FINAL-01-R-M46",
+        "prompt": "A：这几部公交车都去学校吗？／B：只有最前面那（　）去学校。",
+        "answerText": "辆"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-50",
+        "number": 50,
+        "type": "wordBank",
+        "points": 1,
+        "answer": "F",
+        "materialId": "HSK3-FINAL-01-R-M46",
+        "prompt": "A：你跟我去看老李，还是自己先去？／B：一个人去没意思。我们（　）去。",
+        "answerText": "一块儿"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-51",
+        "number": 51,
+        "type": "passageChoice",
+        "points": 1,
+        "answer": "A",
+        "question": "他们最后去了哪里？",
+        "options": {
+          "A": "海边",
+          "B": "电影院",
+          "C": "公园"
+        },
+        "answerText": "海边",
+        "passage": "上星期我和哥哥说好去公园。到了才知道，那天公园不让进。哥哥想去看电影，我说天气这么好，不如去海边。我们就在海边走了半个小时。"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-52",
+        "number": 52,
+        "type": "passageChoice",
+        "points": 1,
+        "answer": "A",
+        "question": "说话人现在怎么练习听汉语？",
+        "options": {
+          "A": "带着问题去听",
+          "B": "听完再看问题",
+          "C": "听懂每个字才做"
+        },
+        "answerText": "带着问题去听",
+        "passage": "过去练习听汉语时，我总想听懂每个字，所以听得很累。现在我先看问题，再听要考的地方。有几个词没听懂，我也能做出不少题。"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-53",
+        "number": 53,
+        "type": "passageChoice",
+        "points": 1,
+        "answer": "C",
+        "question": "开会以前，小王要做什么？",
+        "options": {
+          "A": "把新开会的时间发过去",
+          "B": "把要看的书带过去",
+          "C": "把写好的话发过去"
+        },
+        "answerText": "把写好的话发过去",
+        "passage": "小王，明天上午的会照常在二楼开。以前要带的书这次不用带。大家只要把想说的话写好发给我，我会在会上给大家看。"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-54",
+        "number": 54,
+        "type": "passageChoice",
+        "points": 1,
+        "answer": "B",
+        "question": "山下面的白色是什么？",
+        "options": {
+          "A": "路边的石头",
+          "B": "开着的花",
+          "C": "没化的雪"
+        },
+        "answerText": "开着的花",
+        "passage": "春天，从远处看，我们那里有一座白色的山。第一次看到时，我以为山上都是雪。走近一看，才知道山下面开着白色的花，只有山顶上还有雪。"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-55",
+        "number": 55,
+        "type": "passageChoice",
+        "points": 1,
+        "answer": "B",
+        "question": "说话人在朋友家喝了哪种茶？",
+        "options": {
+          "A": "奶茶",
+          "B": "绿茶",
+          "C": "红茶"
+        },
+        "answerText": "绿茶",
+        "passage": "我去朋友家做客，以为他们会请我喝奶茶。原来他们家早上爱喝红茶，下午喝绿茶。我到他家时正是下午，他请我喝了他爸爸带来的绿茶。"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-56",
+        "number": 56,
+        "type": "passageChoice",
+        "points": 1,
+        "answer": "C",
+        "question": "买了火车票以后，还可以用手机做什么？",
+        "options": {
+          "A": "查看各地天气",
+          "B": "提前约人接站",
+          "C": "换坐别的车"
+        },
+        "answerText": "换坐别的车",
+        "passage": "以前我买火车票，总要早一点去车站。现在手机上就能买票。我发现还有一件事很方便，想坐晚一点儿的车时，也能在手机上换。"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-57",
+        "number": 57,
+        "type": "passageChoice",
+        "points": 1,
+        "answer": "A",
+        "question": "爸爸妈妈在外地工作时，怎么跟“我”说话？",
+        "options": {
+          "A": "周末给我打电话",
+          "B": "每周给我写封信",
+          "C": "每天给我发邮件"
+        },
+        "answerText": "周末给我打电话",
+        "materialId": "HSK3-FINAL-01-R-T57"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-58",
+        "number": 58,
+        "type": "passageChoice",
+        "points": 1,
+        "answer": "B",
+        "question": "为了把书里的故事讲清楚，“我”怎么做？",
+        "options": {
+          "A": "请爷爷先讲一遍",
+          "B": "看着自己的画讲",
+          "C": "把书里的句子背下来"
+        },
+        "answerText": "看着自己的画讲",
+        "materialId": "HSK3-FINAL-01-R-T57"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-59",
+        "number": 59,
+        "type": "passageChoice",
+        "points": 1,
+        "answer": "C",
+        "question": "两个新箱子有什么用？",
+        "options": {
+          "A": "给等车的人放包",
+          "B": "给大家留新的水瓶",
+          "C": "分开放旧纸和瓶子"
+        },
+        "answerText": "分开放旧纸和瓶子",
+        "materialId": "HSK3-FINAL-01-R-T59"
+      },
+      {
+        "id": "HSK3-FINAL-01-R-60",
+        "number": 60,
+        "type": "passageChoice",
+        "points": 1,
+        "answer": "B",
+        "question": "这两个箱子现在放在哪里？",
+        "options": {
+          "A": "小区南门边",
+          "B": "小区北门边",
+          "C": "张阿姨家门口"
+        },
+        "answerText": "小区北门边",
+        "materialId": "HSK3-FINAL-01-R-T59"
+      }
+    ]
+  },
+  "writing": {
+    "examples": {},
+    "items": [
+      {
+        "id": "HSK3-FINAL-01-W-61",
+        "number": 61,
+        "type": "pinyinCharacter",
+        "points": 1,
+        "answer": "句",
+        "prompt": "请你读一下第三（　）话，我没听清楚。",
+        "pinyin": "jù",
+        "reference": "请你读一下第三句话，我没听清楚。"
+      },
+      {
+        "id": "HSK3-FINAL-01-W-62",
+        "number": 62,
+        "type": "pinyinCharacter",
+        "points": 1,
+        "answer": "层",
+        "prompt": "我朋友住在第三（　），楼上还有两家人。",
+        "pinyin": "céng",
+        "reference": "我朋友住在第三层，楼上还有两家人。"
+      },
+      {
+        "id": "HSK3-FINAL-01-W-63",
+        "number": 63,
+        "type": "pinyinCharacter",
+        "points": 1,
+        "answer": "护",
+        "prompt": "妹妹生病住院，是这位（　）士一直在照顾她。",
+        "pinyin": "hù",
+        "reference": "妹妹生病住院，是这位护士一直在照顾她。"
+      },
+      {
+        "id": "HSK3-FINAL-01-W-64",
+        "number": 64,
+        "type": "pinyinCharacter",
+        "points": 1,
+        "answer": "务",
+        "prompt": "刘经理分给我的任（　）是下午去接客人。",
+        "pinyin": "wù",
+        "reference": "刘经理分给我的任务是下午去接客人。"
+      },
+      {
+        "id": "HSK3-FINAL-01-W-65",
+        "number": 65,
+        "type": "pinyinCharacter",
+        "points": 1,
+        "answer": "礼",
+        "prompt": "明天她过生日，我们都给她准备了（　）物。",
+        "pinyin": "lǐ",
+        "reference": "明天她过生日，我们都给她准备了礼物。"
+      },
+      {
+        "id": "HSK3-FINAL-01-W-66",
+        "number": 66,
+        "type": "pictureSentence",
+        "points": 2,
+        "word": "洗衣机",
+        "imageBrief": "年轻女子站在家中，伸手把白色衣服放进打开的洗衣机",
+        "image": "assets/images/final-01-12.jpg",
+        "reference": "姐姐把白衣服放进了洗衣机。"
+      },
+      {
+        "id": "HSK3-FINAL-01-W-67",
+        "number": 67,
+        "type": "pictureSentence",
+        "points": 2,
+        "word": "凉快",
+        "imageBrief": "树下，一个人在长椅上扇扇子。旁边阳光下有人擦汗，树荫边缘清楚",
+        "image": "assets/images/final-01-13.jpg",
+        "reference": "天气很热，树下面比较凉快。"
+      },
+      {
+        "id": "HSK3-FINAL-01-W-68",
+        "number": 68,
+        "type": "pictureSentence",
+        "points": 2,
+        "word": "选择",
+        "imageBrief": "商店里，同一排挂着红、蓝两个书包，女孩拿起红书包给店员看",
+        "image": "assets/images/final-01-14.jpg",
+        "reference": "她选择了颜色深一点儿的书包。"
+      },
+      {
+        "id": "HSK3-FINAL-01-W-69",
+        "number": 69,
+        "type": "pictureSentence",
+        "points": 2,
+        "word": "爬",
+        "imageBrief": "两名孩子沿着山路向上走，身后可看见山脚",
+        "image": "assets/images/final-01-15.jpg",
+        "reference": "两个孩子正在爬山。"
+      },
+      {
+        "id": "HSK3-FINAL-01-W-70",
+        "number": 70,
+        "type": "pictureSentence",
+        "points": 2,
+        "word": "勺子",
+        "imageBrief": "孩子用一把勺子从切成两半的西瓜里舀出一小块，面前没有别的餐具",
+        "image": "assets/images/final-01-16.jpg",
+        "reference": "小男孩用勺子吃西瓜。"
+      }
+    ]
+  },
+  "writingRubric": {
+    "2": "使用指定词，句意完整，内容与图片相符。意思正确的其他句子也可得分。",
+    "1": "使用指定词，能看出主要图意，语序、用词或搭配有明显错误。",
+    "0": "空白、遗漏指定词、句意无法判断，或内容与图片不符。"
+  }
+}

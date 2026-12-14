@@ -291,7 +291,7 @@ function getMockAttempt_(ss, params) {
   var manual = found.filter(function (row) { return String(row[4] || "") === "subjective"; }).length;
   var receipt = { status: "ok", attemptId: attemptId, count: found.length, main: main, manual: manual, complete: main === 1 && manual === 5 };
   // Match the writing receipt and the student identity stored with its submission.
-  if (params.includeGrades === "1" && receipt.complete && /^HSK3-W[1-3]-SP0[1-5]$/.test(lesson) &&
+  if (params.includeGrades === "1" && receipt.complete && /^HSK3-(?:W[1-3]-SP0[1-5]|FINAL-0[12])$/.test(lesson) &&
       new RegExp("^" + lesson + "-[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}-writing$", "i").test(attemptId)) {
     var mainRow = found.find(function (row) { return String(row[4]) === "mock_test"; });
     var submission;

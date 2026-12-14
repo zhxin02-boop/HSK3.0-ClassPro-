@@ -1,0 +1,14 @@
+{
+  "sets": [
+    {
+      "id": "HSK3-FINAL-01",
+      "title": "考前模拟卷第 1 套",
+      "file": "final-01.json"
+    },
+    {
+      "id": "HSK3-FINAL-02",
+      "title": "考前模拟卷第 2 套",
+      "file": "final-02.json"
+    }
+  ]
+}
