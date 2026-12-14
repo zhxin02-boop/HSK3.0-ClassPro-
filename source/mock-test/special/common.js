@@ -5,11 +5,13 @@
   const weeks = {
     1: {name: '第一周', range: '第1–6课'},
     2: {name: '第二周', range: '第7–12课'},
-    3: {name: '第三周', range: '第13–18课'}
+    3: {name: '第三周', range: '第13–18课'},
+    4: {name: '考前模拟卷', folder: 'hsk3-finals'}
   };
   const params = new URLSearchParams(location.search);
 
   function weekForSet(set) {
+    if (typeof set === 'string' && /^HSK3-FINAL-\d{2}$/.test(set)) return 4;
     const match = typeof set === 'string' && set.match(/^HSK3-W([1-9])-SP0[1-5](?:-R\d+)?$/);
     return match && weeks[match[1]] ? Number(match[1]) : null;
   }
@@ -48,7 +50,9 @@
 
   function asset(path, setOrWeek = week) {
     const number = typeof setOrWeek === 'number' ? setOrWeek : weekForSet(setOrWeek);
-    const data = new URL('../../data-model/special-tests/hsk3-w' + (weeks[number] ? number : week) + '/', location.href);
+    const group = weeks[number] ? number : week;
+    const folder = weeks[group].folder || 'hsk3-w' + group;
+    const data = new URL('../../data-model/special-tests/' + folder + '/', location.href);
     return new URL(path, data).href;
   }
 
@@ -153,8 +157,14 @@
   function setupWeekNavigation() {
     document.querySelectorAll('[data-week-name]').forEach(element => { element.textContent = weeks[week].name; });
     document.querySelectorAll('[data-week-range]').forEach(element => { element.textContent = weeks[week].range; });
+    if (weeks[week].folder) {
+      document.querySelectorAll('[data-final-label]').forEach(element => {
+        element.textContent = element.dataset.finalLabel;
+      });
+    }
     const nav = el('week-navigation');
     if (!nav || params.get('mode') === 'classroom') return;
+    nav.replaceChildren();
     for (const [number, info] of Object.entries(weeks)) {
       const current = Number(number) === week;
       const url = new URL(location.href);
@@ -163,7 +173,7 @@
         for (const key of ['set', 'attemptRun', 'report']) url.searchParams.delete(key);
         url.hash = '';
       }
-      const link = node('a', info.name + ' · ' + info.range, 'button' + (current ? '' : ' secondary'));
+      const link = node('a', info.range ? info.name + ' · ' + info.range : info.name, 'button' + (current ? '' : ' secondary'));
       link.href = url.href;
       if (current) link.setAttribute('aria-current', 'page');
       nav.append(link);

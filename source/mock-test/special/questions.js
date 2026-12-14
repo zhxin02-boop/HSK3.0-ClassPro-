@@ -104,8 +104,10 @@
           });
         } else {
           const sample = listening.examples[index === 1 ? 'dialogue' : 'monologue'];
-          const text = Object.entries(sample.options).map(([key, value]) => key + ' ' + value).join('　');
-          section.append(example(text, sample.answer));
+          if (sample) {
+            const text = Object.entries(sample.options).map(([key, value]) => key + ' ' + value).join('　');
+            section.append(example(text, sample.answer));
+          }
           let previousMaterial;
           for (const q of items) {
             const shared = q.sharedMaterialId;
@@ -129,7 +131,7 @@
       sets.forEach(([from, title, help], index) => {
         const section = part('第' + from + '–' + (from + 9) + '题 · ' + title, help);
         let previousMaterial = null;
-        if (index === 2) {
+        if (index === 2 && reading.examples.E3) {
           const demo = reading.examples.E3;
           const sample = example(demo.passage, demo.answer);
           sample.insertBefore(node('p', demo.question), sample.lastChild);
@@ -187,13 +189,15 @@
       const {writing} = test;
       const pinyin = part('第61–65题 · 拼音补字', '根据拼音，填入一个汉字。');
       const hanzi = writing.examples.pinyinCharacter;
-      pinyin.append(example(hanzi.prompt.replace('（　）', '（' + hanzi.pinyin + '）'), hanzi.answer));
+      if (hanzi) pinyin.append(example(hanzi.prompt.replace('（　）', '（' + hanzi.pinyin + '）'), hanzi.answer));
       writing.items.slice(0, 5).forEach(q => pinyin.append(writingQuestion(q, true)));
       const sentence = part('第66–70题 · 看图造句', '用指定的词写一个完整的句子，由教师批改。');
       const demo = writing.examples.pictureSentence;
-      const sample = example(demo.word, demo.answer);
-      sample.prepend(photo(demo.image, '书写例题图片'));
-      sentence.append(sample);
+      if (demo) {
+        const sample = example(demo.word, demo.answer);
+        sample.prepend(photo(demo.image, '书写例题图片'));
+        sentence.append(sample);
+      }
       writing.items.slice(5).forEach(q => sentence.append(writingQuestion(q, false)));
       parent.append(pinyin, sentence);
     }
