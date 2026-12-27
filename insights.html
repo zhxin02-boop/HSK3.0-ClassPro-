@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>成长记录 · 教学与测评实况｜Chinese ClassPro+</title>
+  <link rel="stylesheet" href="assets/css/common.css">
+  <link rel="stylesheet" href="assets/css/insights.css">
+  <script defer src="assets/js/site-config.js"></script>
+  <script defer src="assets/js/shared-shell.js"></script>
+  <script defer src="assets/js/insights.js"></script>
+</head>
+<body data-page="insights">
+  <header class="masthead"></header>
+  <main class="container subpage">
+    <div class="view-head">
+      <div>
+        <h1><span class="pair"><span lang="zh-CN">成长记录 · 教学与测评实况</span><span lang="en">Growth Records · Teaching and assessment</span><span lang="ru">Прогресс · Занятия и оценивание</span></span></h1>
+        <p><span class="pair"><span lang="zh-CN">直观呈现学生学习状态、自测水平分布与班级教学动态</span><span lang="en">Explore learning activity, assessment levels and class trends.</span><span lang="ru">Учебная активность, результаты тестов и динамика по группам.</span></span></p>
+        <span data-live-extra hidden></span>
+      </div>
+      <div class="actions">
+        <select id="cohort"></select>
+        <a class="workspace" id="dashboard-link" data-link="teacher"><span class="pair"><span lang="zh-CN">进入教师工作空间</span><span lang="en">Teacher Workspace</span><span lang="ru">Кабинет преподавателя</span></span><svg class="forward" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+      </div>
+    </div>
+    <div id="indicators" aria-live="polite"></div>
+    <div class="graphs">
+      <section class="glass chart">
+        <div class="chart-top">
+          <h2><span class="pair"><span lang="zh-CN">学习状态与月度累计趋势</span><span lang="en">Cumulative activity</span><span lang="ru">Динамика активности</span></span></h2>
+          <button id="chart-value" type="button"></button>
+        </div>
+        <ul id="phases"></ul>
+        <div class="trend">
+          <div id="rules"></div>
+          <svg viewBox="0 0 500 150" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="area" x1="0" y1="0" x2=".2" y2="1"><stop stop-color="#6FA894" stop-opacity=".34"/><stop offset="1" stop-color="#e7b95a" stop-opacity=".04"/></linearGradient>
+              <linearGradient id="thread"><stop stop-color="#6FA894"/><stop offset="1" stop-color="#126B48"/></linearGradient>
+            </defs>
+            <path id="area-path" fill="url(#area)"/>
+            <path id="curve" fill="none" stroke="url(#thread)" stroke-width="2.6" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+          </svg>
+          <div id="months"></div>
+        </div>
+      </section>
+      <section class="glass chart">
+        <div class="chart-top">
+          <h2 id="mode-heading"></h2>
+          <div class="tabs" id="metric-tabs">
+            <button data-chart="archive"><span class="pair"><span lang="zh-CN">试卷级别</span><span lang="en">Papers</span><span lang="ru">Работы</span></span></button>
+            <button data-chart="new"><span class="pair"><span lang="zh-CN">定级结果</span><span lang="en">Results</span><span lang="ru">Уровни</span></span></button>
+          </div>
+        </div>
+        <p id="sample-source"></p>
+        <div class="bars" id="histogram"></div>
+      </section>
+    </div>
+    <section class="glass compare">
+      <div class="compare-head">
+        <div><h2><span class="pair"><span lang="zh-CN">班级学情分析</span><span lang="en">Class activity</span><span lang="ru">Анализ групп</span></span></h2><p id="class-period"></p></div>
+        <div class="tabs compare-tabs">
+          <button data-view="mix"><span class="pair"><span lang="zh-CN">环节占比</span><span lang="en">Activity mix</span><span lang="ru">По этапам</span></span></button>
+          <button data-view="average"><span class="pair"><span lang="zh-CN">人均记录</span><span lang="en">Per learner</span><span lang="ru">На студента</span></span></button>
+          <button data-view="accuracy"><span class="pair"><span lang="zh-CN">课堂正确率</span><span lang="en">Class accuracy</span><span lang="ru">Верные ответы</span></span></button>
+          <button data-view="skills"><span class="pair"><span lang="zh-CN">题型分析</span><span lang="en">Task analysis</span><span lang="ru">По заданиям</span></span></button>
+        </div>
+      </div>
+      <div id="group-rows"></div>
+      <div class="comparison-notes">
+        <p id="finding"></p>
+        <p><span class="pair"><span lang="zh-CN">各班的课程级别、课时和练习内容不同，数据仅描述本班学习情况。</span><span lang="en">Course levels, hours and tasks vary. Interpret each group in its own context.</span><span lang="ru">Уровень, часы и задания различаются. Оценивайте каждую группу отдельно.</span></span></p>
+      </div>
+      <details class="method">
+        <summary><span class="pair"><span lang="zh-CN">数据来源与统计口径说明</span><span lang="en">Sources and methodology</span><span lang="ru">Источники и методика</span></span></summary>
+        <p id="archive-method"></p><p id="class-method"></p>
+        <p><a id="more-detail" data-link="teacherDashboard"><span class="pair"><span lang="zh-CN">前往教师端查看教学详情 →</span><span lang="en">Open detailed teaching records →</span><span lang="ru">Учебные записи для преподавателей →</span></span></a></p>
+        <p><span class="pair"><span lang="zh-CN">6 月累计点合并两份春季报告。152 条测评记录含 106 条模拟测试记录和 46 条主观题提交，按试卷级别归类。同一人可能提交多次，无法据此推算入学水平。</span><span lang="en">The June total combines the two spring reports. The 152 records comprise 106 mock test records and 46 open-response submissions grouped by paper level. Multiple submissions per learner are possible. Placement levels cannot be inferred from these records.</span><span lang="ru">В июне объединены два весенних отчёта. В 152 записи входят 106 пробных тестов и 46 открытых ответов. Группировка по уровню работы учитывает повторные попытки и не определяет уровень владения языком.</span></span></p>
+        <p><span class="pair"><span lang="zh-CN">定级结果单独统计本机已完成的测评，每次交卷计一次，仅保存五档匿名计数。接入汇总接口后可按班显示独立的定级统计。新增结果不计入历史归档。</span><span lang="en">Each completed local assessment adds one anonymous count to a level. A connected aggregate source can supply separate group distributions. New results remain separate from the archive.</span><span lang="ru">Устройство хранит только анонимные счётчики по пяти уровням. Каждый завершённый тест учитывается один раз. Данные групп можно получать из отдельного источника. Новые результаты не меняют архив.</span></span></p>
+      </details>
+    </section>
+  </main>
+  <footer class="site-footer"></footer>
+</body>
+</html>

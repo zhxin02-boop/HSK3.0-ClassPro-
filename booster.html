@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HSK 加油站 | Chinese ClassPro+</title>
+  <link rel="stylesheet" href="assets/css/common.css">
+  <link rel="stylesheet" href="assets/css/booster.css">
+  <script defer src="assets/js/site-config.js"></script>
+  <script defer src="assets/js/shared-shell.js"></script>
+  <script defer src="assets/js/hsk-bible-data.js"></script>
+  <script defer src="assets/js/voice-index.js"></script>
+  <script defer src="assets/js/speech.js"></script>
+  <script defer src="assets/js/booster.js"></script>
+</head>
+<body data-page="booster">
+  <header class="masthead"></header>
+  <main class="container subpage">
+    <div class="hub-heading">
+      <div>
+        <h1 class="pair"><span lang="zh-CN">HSK 加油站</span><span lang="en">HSK Study Hub</span><span lang="ru">Тренажёр HSK</span></h1>
+        <p class="hub-intro pair"><span lang="zh-CN">每日 3 分钟微补给，轻松积累实用中文</span><span lang="en">Three minutes a day to build practical Chinese skills.</span><span lang="ru">Три минуты в день для практики китайского языка.</span></p>
+      </div>
+      <div class="hub-tools">
+        <div class="switch mode" role="group">
+          <button type="button" data-mode="daily" class="pair" aria-pressed="true"><span lang="zh-CN">今日主推</span><span lang="en">Today</span><span lang="ru">Сегодня</span></button>
+          <button type="button" data-mode="topics" class="pair" aria-pressed="false" aria-controls="topics"><span lang="zh-CN">专题自选</span><span lang="en">Topics</span><span lang="ru">Темы</span></button>
+        </div>
+        <div class="switch level" role="group">
+          <button type="button" data-level="1" aria-pressed="false">HSK 1</button>
+          <button type="button" data-level="3" aria-pressed="true">HSK 3</button>
+        </div>
+      </div>
+    </div>
+    <div id="topics" role="group" hidden>
+      <button type="button" data-topic="campus"></button>
+      <button type="button" data-topic="classifiers"></button>
+      <button type="button" data-topic="grammar"></button>
+      <button type="button" data-topic="hanzi"></button>
+      <button type="button" data-topic="saved"></button>
+    </div>
+    <div class="study-layout">
+      <section class="glass studio">
+        <div class="unit-bar">
+          <span class="stamp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <circle cx="12" cy="13.5" r="8.5"/><path d="M12 8v5.5l3 2M9.5 2h5M12 2v3M19 6l1.5-1.5"/>
+            </svg>
+            <span id="unit-tag"></span>
+          </span>
+          <span id="unit-level"></span>
+          <div class="unit-nav">
+            <button id="prev-card" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m12 5-5 5 5 5"/></svg></button>
+            <span id="counter"></span>
+            <button id="next-card" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m8 5 5 5-5 5"/></svg></button>
+            <button type="button" id="bookmark" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 4A1.5 1.5 0 0 1 6 2.5h8A1.5 1.5 0 0 1 15.5 4v13L10 13.5 4.5 17Z"/></svg></button>
+          </div>
+        </div>
+        <div class="unit">
+          <div class="headword">
+            <h2 lang="zh-CN" id="hub-word"></h2>
+            <div class="definition">
+              <div class="listen">
+                <span id="hub-pinyin" lang="zh-Latn"></span>
+                <button type="button" id="hub-sound" class="say" aria-pressed="false">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+                    <path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="sound-wave" d="M15.5 8.7a5 5 0 0 1 0 6.6M18.5 5a9.5 9.5 0 0 1 0 14"/>
+                  </svg>
+                </button>
+              </div>
+              <p id="gloss"></p>
+              <span id="audio-note" role="status"></span>
+            </div>
+            <svg class="still-life" aria-hidden="true" viewBox="0 -14 236 126">
+              <defs>
+                <linearGradient id="sketch-page" x1="0" y1=".2" x2=".2" y2="1"><stop stop-color="#fffef6"/><stop offset="1" stop-color="#f4dfb4"/></linearGradient>
+                <linearGradient id="sketch-edge" x2="0" y2="1"><stop stop-color="#faf2d8"/><stop offset="1" stop-color="#d8bc81"/></linearGradient>
+                <linearGradient id="sketch-jade" x1="0" x2=".4" y2="1"><stop stop-color="#7ba786"/><stop offset="1" stop-color="#366953"/></linearGradient>
+                <radialGradient id="sketch-light"><stop stop-color="#f5d69b" stop-opacity=".7"/><stop offset="1" stop-color="#f5d69b" stop-opacity="0"/></radialGradient>
+                <radialGradient id="sketch-shadow"><stop stop-color="#766039" stop-opacity=".3"/><stop offset="1" stop-color="#766039" stop-opacity="0"/></radialGradient>
+                <g id="book-leaf">
+                  <path d="M0 0Q-18-3-32-25Q-10-21 0 0" fill="url(#sketch-jade)"/>
+                  <path d="M-1-1Q-20-11-29-22" fill="none" stroke="#f2ebba" stroke-width=".6"/>
+                </g>
+              </defs>
+              <ellipse cx="112" cy="65" rx="112" ry="58" fill="url(#sketch-light)"/>
+              <ellipse cx="112" cy="92" rx="100" ry="15" fill="url(#sketch-shadow)"/>
+              <circle cx="97" cy="39" r="28" fill="#efcb7b" opacity=".41"/>
+              <g transform="translate(157 81)" opacity=".9">
+                <path d="M0 0Q7-36 41-76M9-32Q10-57 0-77M14-41Q27-54 64-51M2-12Q18-30 49-26" stroke="#74935b" fill="none" stroke-width="1.5"/>
+                <use href="#book-leaf" transform="translate(10 -38) rotate(10)"/>
+                <use href="#book-leaf" transform="translate(4 -68) rotate(30) scale(.66)"/>
+                <use href="#book-leaf" transform="translate(38 -73) rotate(80) scale(.78)"/>
+                <use href="#book-leaf" transform="translate(27 -57) rotate(33) scale(.63)"/>
+                <use href="#book-leaf" transform="translate(55 -51) rotate(119) scale(.69)"/>
+                <use href="#book-leaf" transform="translate(33 -49) rotate(165) scale(.96)"/>
+                <use href="#book-leaf" transform="translate(46 -26) rotate(128) scale(.85)"/>
+                <use href="#book-leaf" transform="translate(23 -24) rotate(168) scale(.77)"/>
+              </g>
+              <g stroke-linejoin="round">
+                <path d="m27 77 25-36 65 10 49-4 25 43-83 10Z" fill="#275745" stroke="#234535" stroke-width="2"/>
+                <path d="m29 74 24-32 63 9 50-5 21 40-79 11-79-21Z" fill="#f9e9c3" stroke="#bfa06b"/>
+                <path d="m36 69 19-29q32 1 62 14 27-11 47-12l18 38-74 15Z" fill="url(#sketch-edge)" stroke="#c2a975"/>
+                <path d="M38 67 56 34q36 0 61 19l-9 41Q84 70 38 67Z" fill="url(#sketch-page)" stroke="#d9bb80"/>
+                <path d="m117 53-9 41q20-18 72-16l-19-42q-25 2-44 17" fill="url(#sketch-page)" stroke="#d9bb80"/>
+                <path d="M114 55Q88 33 58 32L43 63Q80 65 108 91l8-36" fill="#fffced" stroke="#ebd8ae"/>
+                <path d="M117 53q21-19 42-20l16 41q-42 0-65 16Z" fill="#fffdf5" stroke="#e7d2a2"/>
+                <path d="M63 42Q90 48 104 61M60 47Q88 53 102 66M57 52Q82 57 96 68M56 57Q75 60 86 67M127 54q13-9 28-10M126 59q14-9 31-10M125 64q17-9 34-9M124 69q9-5 23-7" fill="none" stroke="#dbccaa" stroke-width="1.25" stroke-linecap="round"/>
+                <path d="M136 39q4-2 9-3l6 13-6-1-3 5Z" fill="#b97431"/>
+              </g>
+              <path d="m45 14 2 7 6 2-6 2-2 7-2-7-6-2 6-2zM117 9l1 4 4 2-4 1-1 4-1-4-4-1 4-2Z" fill="#daa149"/>
+            </svg>
+          </div>
+          <div class="exchange">
+            <h3 id="context-title"></h3>
+            <div id="dialogue"></div>
+            <div class="hint">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M8 16C8 13 5 13 5 9a7 7 0 0 1 14 0c0 4-3 4-3 7ZM9 19h6M10.5 22h3"/></svg>
+              <span id="combination"></span>
+            </div>
+          </div>
+          <div class="quiz">
+            <h3 class="pair"><span lang="zh-CN">随堂小练</span><span lang="en">Quick practice</span><span lang="ru">Практика</span></h3>
+            <p id="challenge" lang="zh-CN"></p>
+            <div class="quiz-tools">
+              <div id="choices" role="group" lang="zh-CN" aria-labelledby="challenge"></div>
+              <button type="button" id="complete" aria-disabled="true"><span></span><svg class="forward" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+            </div>
+            <p id="answer-note" role="status"></p>
+          </div>
+        </div>
+        <div class="empty-shelf" hidden>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 27V7Q7 4 10 4H22Q25 4 25 7V27L16 21Z M12 12H20M16 8V16"/></svg>
+          <p></p>
+          <a href="./hsk-map.html" class="pair"><span lang="zh-CN">去知识图谱选词 →</span><span lang="en">Explore the map →</span><span lang="ru">Открыть карту HSK →</span></a>
+        </div>
+      </section>
+      <aside class="garden glass" aria-labelledby="growth-title">
+        <div class="garden-title">
+          <h2 class="pair" id="growth-title"><span lang="zh-CN">竹节成长 · 节节高</span><span lang="en">Bamboo growth</span><span lang="ru">Рост бамбука</span></h2>
+          <button id="reset-growth" type="button"></button>
+        </div>
+        <div id="grove" aria-hidden="true"></div>
+        <p id="streak" aria-live="polite"></p>
+        <div class="goal" aria-hidden="true"><i></i></div>
+      </aside>
+    </div>
+    <div class="resource-link"><a id="hub-start">
+      <span class="pair"><span lang="zh-CN">查看课后复习资源</span><span lang="en">Open review materials</span><span lang="ru">Материалы для повторения</span></span>
+      <svg class="forward" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
+    </a></div>
+  </main>
+  <footer class="site-footer"></footer>
+</body>
+</html>

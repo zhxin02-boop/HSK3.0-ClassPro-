@@ -3,103 +3,227 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Chinese ClassPro+ 一体化国际中文教学平台，连接课前、课中与课后学习。">
+  <meta name="description" content="Chinese ClassPro+ 一体化国际中文教学平台。Explore HSK levels and enter the teacher workspace or student portal.">
   <title>Chinese ClassPro+｜一体化国际中文教学平台</title>
-  <link rel="stylesheet" href="source/shared/classpro-theme.css">
-  <link rel="stylesheet" href="classpro-home.css">
+  <link rel="stylesheet" href="assets/css/common.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <link rel="preload" as="image" href="assets/home/hero-poster.jpg" fetchpriority="high">
+  <script defer src="assets/js/site-config.js"></script>
+  <script defer src="assets/js/shared-shell.js"></script>
+  <script defer src="assets/js/home.js"></script>
+  <script defer src="assets/home/motion.js"></script>
 </head>
-<body>
-  <main class="home-shell">
-    <header class="home-topbar">
-      <a class="home-brand" href="./index.html" aria-label="Chinese ClassPro+ 首页">
-        <span class="home-brand-mark" aria-hidden="true">蒲</span>
-        <span><strong>CHINESE CLASSPRO+</strong><small>一体化国际中文教学平台</small></span>
-      </a>
-      <span class="journey-pill"><i></i>课前 · 课中 · 课后</span>
-    </header>
-
-    <section class="home-hero">
-      <div class="hero-copy">
-        <p class="cp-eyebrow">Teacher-defined · Learner-centered · AI-connected</p>
-        <h1>教师定义课堂，<br>学生自在生长，<br><em>智能连接每一次教与学。</em></h1>
-        <p class="hero-slogan-en" lang="en">Teachers shape the classroom. Learners grow in their own way. Intelligence connects every moment of teaching and learning.</p>
-        <p class="hero-lead">ClassPro 用智能连接课前发现、课中互动与课后反馈：让教师看见学习如何发生，据此调整教学；让学生看见自己如何成长，知道下一步去哪里。</p>
-        <p class="hero-lead-en" lang="en">ClassPro connects discovery before class, interaction during class, and feedback after class—helping teachers see how learning happens and helping learners see their growth and next step.</p>
-      </div>
-
-      <div class="learning-loop" aria-label="课前、课中、课后教学闭环">
-        <div class="loop-core"><strong>ClassPro+</strong><small>连接每一次教与学</small></div>
-        <div class="loop-node before"><span>01</span><b>课前</b><small>发现学情<br>Discover</small></div>
-        <div class="loop-node during"><span>02</span><b>课中</b><small>互动生长<br>Engage</small></div>
-        <div class="loop-node after"><span>03</span><b>课后</b><small>反馈巩固<br>Reflect</small></div>
-      </div>
-    </section>
-
-    <section class="role-section" aria-labelledby="role-heading">
-      <header class="section-heading">
-        <div><p class="cp-eyebrow">Choose your workspace</p><h2 id="role-heading">从你的角色进入 ClassPro</h2></div>
-        <p>同一套课程与学习数据，为教师和学生提供各自清晰的工作空间。<br><span lang="en">One connected learning journey, designed for two different roles.</span></p>
-      </header>
-
-      <div class="role-grid">
-        <article class="role-card teacher-card">
-          <div class="role-visual teacher-visual" aria-hidden="true">
-            <span class="role-symbol">师</span>
-            <div class="visual-bars"><i></i><i></i><i></i></div>
+<body data-page="index">
+  <header class="masthead"></header>
+  <main>
+    <div class="container">
+      <section class="hero" aria-labelledby="headline">
+        <div class="intro">
+          <p class="kicker"><span class="pair"><span lang="zh-CN">一体化国际中文教学平台</span><span lang="en">Chinese teaching and learning</span><span lang="ru">Платформа для изучения китайского</span></span></p>
+          <h1 class="pair" id="headline">
+            <span lang="zh-CN">教师定义课堂<br>学生自在生长</span>
+            <span lang="en">Teachers lead the way<br>Students grow at their own pace</span>
+            <span lang="ru">Учитель задаёт курс<br>У каждого свой темп</span>
+          </h1>
+          <p class="pair connection"><span lang="zh-CN">智能连接每一次教与学</span><span lang="en">AI connects teaching and learning.</span><span lang="ru">ИИ помогает учить и учиться</span></p>
+          <p class="intro-copy"><span class="pair"><span lang="zh-CN">连接课前预习、课中互动与课后反馈，<br>让教师看见学习如何发生，让学生看清下一步。</span><span lang="en">From preparation to feedback, teachers see how students learn and students know what to practise next.</span><span lang="ru">От подготовки к уроку до обратной связи. Преподаватель видит прогресс, а студент знает, что повторить.</span></span></p>
+          <nav class="entrances">
+            <a class="entry teacher" data-link="teacher" href="https://classpro-learning-space.luckysong32768.chatgpt.site/?role=teacher"><span class="pair"><span lang="zh-CN">教师进入<small lang="en">Teacher</small></span><span lang="en">Teacher Portal</span><span lang="ru">Учителю<small lang="en">Teacher</small></span></span><svg class="forward" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+            <a class="entry student" data-link="student" href="https://classpro-learning-space.luckysong32768.chatgpt.site/?role=student"><span class="pair"><span lang="zh-CN">学生进入<small lang="en">Student</small></span><span lang="en">Student Portal</span><span lang="ru">Студенту<small lang="en">Student</small></span></span><svg class="forward" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+          </nav>
+        </div>
+        <div class="stage">
+          <div class="feather" id="scene" aria-hidden="true">
+            <div class="layers">
+              <img class="motion-backup" width="1280" height="720" data-src="assets/home/hero-motion.webp" alt="">
+              <video class="primary" src="assets/home/hero-loop.mp4" poster="assets/home/hero-poster.jpg" autoplay muted loop playsinline preload="auto" disablepictureinpicture></video>
+              <video class="secondary" muted playsinline preload="none" disablepictureinpicture></video>
+              <div class="foreground">
+                <div class="dust"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <i class="wisp"></i><i class="wisp"></i>
+              </div>
+            </div>
           </div>
-          <p class="role-kicker">Teacher workspace</p>
-          <h3>教师端</h3>
-          <p class="role-description">选择课程、组织课堂、查看学情并完成反馈，让数据真正回到教学决策中。</p>
-          <p class="role-description-en" lang="en">Plan lessons, guide classroom interaction, understand learning progress, and turn evidence into better teaching decisions.</p>
-          <ul class="feature-list">
-            <li><span>课程组织</span><small>Course planning</small></li>
-            <li><span>课堂互动</span><small>Live interaction</small></li>
-            <li><span>学情与反馈</span><small>Insights &amp; feedback</small></li>
-          </ul>
-          <a class="role-action" href="source/teacher/index.html?direct=1"><span>教师进入</span><small>Open Teacher Workspace</small><b>→</b></a>
-        </article>
-
-        <article class="role-card student-card">
-          <div class="role-visual student-visual" aria-hidden="true">
-            <span class="role-symbol">学</span>
-            <div class="visual-trail"><i></i><i></i><i></i><i></i></div>
+          <div class="anchors">
+            <a class="anchor beginner" href="./hsk-map.html?band=1-3">
+              <span class="pair"><span lang="zh-CN"><b>HSK 1–3 · 初等</b><span>你好 nǐ hǎo<span class="expand"> · 生活交际</span></span></span><span lang="en"><b>HSK 1–3<span class="expand"> · Basic</span></b><span>Daily <span class="expand">conversation</span><span class="short">life</span></span></span><span lang="ru"><b>HSK 1–3<span class="expand"> · Базовый</span></b><span>Общение</span></span></span>
+              <i class="pulse" aria-hidden="true"></i>
+            </a>
+            <a class="anchor intermediate" href="./hsk-map.html?band=4-6">
+              <span class="pair"><span lang="zh-CN"><b>HSK 4–6 · 中等</b><span>表达 · 叙事<span class="expand"> · 职场</span></span></span><span lang="en"><b>HSK 4–6</b><span>Intermediate</span></span><span lang="ru"><b>HSK 4–6<span class="expand"> · Средний</span></b><span>Работа и учёба</span></span></span>
+              <i class="pulse" aria-hidden="true"></i>
+            </a>
+            <a class="anchor advanced" href="./hsk-map.html?band=7-9">
+              <span class="pair"><span lang="zh-CN"><b>HSK 7–9 · 高等</b><span>思辨 · 文化<span class="expand"> · 学术</span></span></span><span lang="en"><b>HSK 7–9<span class="expand"> · Advanced</span></b><span>Academic<span class="expand"> Chinese</span></span></span><span lang="ru"><b>HSK 7–9<span class="expand"> · Высший</span></b><span>Наука и культура</span></span></span>
+              <i class="pulse" aria-hidden="true"></i>
+            </a>
           </div>
-          <p class="role-kicker">Student journey</p>
-          <h3>学生端</h3>
-          <p class="role-description">沿课程路径完成预习、课堂学习和课后巩固，看见自己的进步与下一步方向。</p>
-          <p class="role-description-en" lang="en">Move through preparation, classroom learning, and review—while seeing your progress and knowing what comes next.</p>
-          <ul class="feature-list">
-            <li><span>课前预习</span><small>Prepare</small></li>
-            <li><span>课中学习</span><small>Participate</small></li>
-            <li><span>课后成长</span><small>Review &amp; grow</small></li>
-          </ul>
-          <a class="role-action" href="source/student/entry.html?direct=1"><span>学生进入</span><small>Select class and name</small><b>→</b></a>
-        </article>
+          <button type="button" class="playback" aria-controls="scene" aria-label="暂停动画 / Pause animation" hidden>
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <path class="pause" d="M6.7 4.5v11m6.6-11v11" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+              <path class="play" d="M5 4a1 1 0 0 1 1.6-.8l10 6a1 1 0 0 1 0 1.6l-10 6A1 1 0 0 1 5 16Z" fill="currentColor"/>
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <ol class="steps">
+        <li>
+          <span class="phase-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24"><rect x="5" y="4.5" width="14" height="17" rx="2.5"/><rect x="9" y="2" width="6" height="5" rx="1.5" fill="#edf7f1"/><path d="m8.5 14 2.4 2.4 4.8-5.3"/></svg>
+          </span>
+          <div>
+            <h2 class="step-title"><span class="pair"><span lang="zh-CN">课前<span class="phase-dot"> · </span><span class="phase-name">发现学情</span></span><span lang="en">Before class<span class="phase-dot"> · </span><span class="phase-name">Discover</span></span><span lang="ru">До урока<span class="phase-dot"> · </span><span class="phase-name">Подготовка</span></span></span></h2>
+            <p><span class="pair"><span lang="zh-CN">预习诊断先行，教与学皆有据可依</span><span lang="en">Identify what to practise before class.</span><span lang="ru">Проверьте, что стоит повторить.</span></span></p>
+          </div>
+        </li>
+        <li>
+          <span class="phase-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24"><path d="M6 16H5a2.5 2.5 0 0 1-2.5-2.5v-8A2.5 2.5 0 0 1 5 3h10a2.5 2.5 0 0 1 2.5 2.5V8M6.5 8H11"/><path d="M11 10h8a2 2 0 0 1 2 2v9l-4-3h-6a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2Z"/><path d="M13 14h4"/></svg>
+          </span>
+          <div>
+            <h2 class="step-title"><span class="pair"><span lang="zh-CN">课中<span class="phase-dot"> · </span><span class="phase-name">互动生长</span></span><span lang="en">In class<span class="phase-dot"> · </span><span class="phase-name">Engage</span></span><span lang="ru">На уроке<span class="phase-dot"> · </span><span class="phase-name">Обсуждение</span></span></span></h2>
+            <p><span class="pair"><span lang="zh-CN">实时多维互动，让每个表达被看见</span><span lang="en">Give everyone a chance to speak.</span><span lang="ru">Дайте каждому высказаться.</span></span></p>
+          </div>
+        </li>
+        <li>
+          <span class="phase-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24"><path d="M4 3v15a2 2 0 0 0 2 2h15M8 14l4-4 3 3 6-7m-5 0h5v5"/></svg>
+          </span>
+          <div>
+            <h2 class="step-title"><span class="pair"><span lang="zh-CN">课后<span class="phase-dot"> · </span><span class="phase-name">反馈巩固</span></span><span lang="en">After class<span class="phase-dot"> · </span><span class="phase-name">Reflect</span></span><span lang="ru">После урока<span class="phase-dot"> · </span><span class="phase-name">Закрепление</span></span></span></h2>
+            <p><span class="pair"><span lang="zh-CN">根据学习反馈，明确下一步练习方向</span><span lang="en">Use feedback to plan the next step.</span><span lang="ru">Выберите задания по итогам урока.</span></span></p>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <section class="explore" aria-labelledby="explore-title">
+      <div class="container">
+        <p class="eyebrow" lang="en">CLASSPRO ECOSYSTEM</p>
+        <h2 id="explore-title"><span class="pair"><span lang="zh-CN">探索 ClassPro 生态</span><span lang="en">Explore ClassPro</span><span lang="ru">Возможности ClassPro</span></span></h2>
+        <div class="directory">
+          <a class="glass guide guide-hsk-map" href="./hsk-map.html">
+            <div class="guide-text">
+              <h3><span class="guide-index">01</span><span class="pair"><span lang="zh-CN">知识图谱</span><span lang="en">HSK 3.0 Map</span><span lang="ru">Карта HSK</span></span></h3>
+              <p><span class="pair"><span lang="zh-CN">查词语、看例句，<br>按新版考纲梳理知识点。</span><span lang="en">Look up words and examples by HSK level.</span><span lang="ru">Изучайте слова и примеры по уровням HSK.</span></span></p>
+              <span class="visit"><span class="pair"><span lang="zh-CN">进入专页</span><span lang="en">Explore</span><span lang="ru">Перейти</span></span><svg class="forward" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span>
+            </div>
+            <div class="preview map-sample" aria-hidden="true">
+              <svg viewBox="0 0 228 154" lang="zh-CN">
+                <g fill="none" stroke-width="1.5">
+                  <path d="M105 77C71 74 93 30 62 30M107 79C70 77 85 104 51 104" stroke="#8fbea8"/>
+                  <path d="M115 78C162 78 130 52 174 52M123 77C165 80 124 128 154 128" stroke="#dcb878"/>
+                </g>
+                <g class="map-core" text-anchor="middle" fill="white">
+                  <circle cx="109" cy="74" r="31" fill="#e3f3eb" stroke="#abd2be"/>
+                  <circle cx="109" cy="74" r="26" fill="#126b48"/>
+                  <text x="109" y="78" font-size="24" font-weight="600">把</text>
+                  <text x="109" y="93" font-size="11">bǎ</text>
+                </g>
+                <g text-anchor="middle" font-size="13" font-weight="600">
+                  <rect x="28" y="16" width="61" height="28" rx="14" fill="#ebf6ef" stroke="#b1d3bf"/>
+                  <text x="58.5" y="35" fill="#155f46">放在…</text>
+                  <rect x="10" y="90" width="51" height="28" rx="14" fill="#e3f2eb" stroke="#a4caba"/>
+                  <text x="35.5" y="109" fill="#155f46">写完</text>
+                  <rect x="155" y="38" width="63" height="28" rx="14" fill="#fceacb" stroke="#edc782"/>
+                  <text x="186.5" y="57" fill="#895018">被字句</text>
+                  <rect x="122" y="114" width="64" height="28" rx="14" fill="#fffbf2" stroke="#dfc99f"/>
+                  <text x="154" y="133" fill="#77562c">交作业</text>
+                </g>
+              </svg>
+            </div>
+          </a>
+          <a class="glass guide guide-self-test" href="./self-test.html">
+            <div class="guide-text">
+              <h3><span class="guide-index">02</span><span class="pair"><span lang="zh-CN">HSK 自测</span><span lang="en">Self-Test</span><span lang="ru">Тест HSK</span></span></h3>
+              <p><span class="pair"><span lang="zh-CN">自主评估中文水平，<br>或参加入学分班测试。</span><span lang="en">Check your level or take a placement test.</span><span lang="ru">Оцените свой уровень или пройдите тест для выбора группы.</span></span></p>
+              <span class="visit"><span class="pair"><span lang="zh-CN">进入专页</span><span lang="en">Explore</span><span lang="ru">Перейти</span></span><svg class="forward" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span>
+            </div>
+            <div class="preview tests-sample" aria-hidden="true">
+              <div class="channel">
+                <b><span class="pair"><span lang="zh-CN">自主自测</span><span lang="en">Self-test</span><span lang="ru">Самотест</span></span></b>
+                <span class="mini-lines"><i></i><i></i><i></i></span>
+                <span class="channel-go"></span>
+              </div>
+              <div class="channel">
+                <b><span class="pair"><span lang="zh-CN">分班定级</span><span lang="en">Placement</span><span lang="ru">В группу</span></span></b>
+                <span class="mini-lines"><i></i><i></i><i></i></span>
+                <span class="channel-go"></span>
+              </div>
+            </div>
+          </a>
+          <a class="glass guide guide-booster" href="./booster.html">
+            <div class="guide-text">
+              <h3><span class="guide-index">03</span><span class="pair"><span lang="zh-CN">HSK 加油站</span><span lang="en">Study Hub</span><span lang="ru">Тренажёр</span></span></h3>
+              <p><span class="pair"><span lang="zh-CN">每天练习 3 分钟，<br>用对话和小测巩固新词。</span><span lang="en">Review new words with a three-minute dialogue and quiz.</span><span lang="ru">Три минуты в день на диалог и повторение новых слов.</span></span></p>
+              <span class="visit"><span class="pair"><span lang="zh-CN">进入专页</span><span lang="en">Explore</span><span lang="ru">Перейти</span></span><svg class="forward" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span>
+            </div>
+            <div class="preview bamboo-sample" aria-hidden="true">
+              <svg viewBox="0 0 228 154" lang="zh-CN">
+                <defs>
+                  <g id="practice-grid">
+                    <rect x="0" y="0" width="53" height="53" fill="#fffcf5" stroke="#d9c9ab"/>
+                    <path d="M0 0l53 53M0 53L53 0M0 26.5h53M26.5 0v53" fill="none" stroke="#ddcdb1" stroke-width=".75" stroke-dasharray="3 3"/>
+                  </g>
+                  <g id="stem-node">
+                    <circle r="8.2" fill="#efcf86" opacity=".28"/>
+                    <circle r="4.7" fill="#e3ac4d" stroke="#fffdf9" stroke-width="1.6"/>
+                  </g>
+                </defs>
+                <use href="#practice-grid" x="14" y="49"/>
+                <use href="#practice-grid" x="69" y="49"/>
+                <g text-anchor="middle" fill="#282824" font-size="40" style="font-family:var(--font-kaiti)">
+                  <text x="40.5" y="89">复</text><text x="95.5" y="89">习</text>
+                </g>
+                <path d="M149 137Q157 110 156 78Q157 42 175 16Q160 49 161 79Q162 111 149 137Z" fill="#347e56"/>
+                <g fill="none" stroke="#367d57" stroke-width="1.45" stroke-linecap="round">
+                  <path d="M154 108Q164 85 188 83M158 76Q156 56 143 45M165 44Q173 31 189 31"/>
+                </g>
+                <path d="M190 83Q204 74 220 84Q201 90 174 86Q185 84 190 83" fill="#77a875"/>
+                <path d="M149 51Q131 41 129 18Q146 30 149 51" fill="#418962"/>
+                <path d="M179 34Q190 15 211 16Q202 27 179 34" fill="#8abd82"/>
+                <g class="mini-joints">
+                  <use href="#stem-node" x="155.5" y="108"/>
+                  <use href="#stem-node" x="158.5" y="76"/>
+                  <use href="#stem-node" x="164.5" y="44"/>
+                </g>
+              </svg>
+            </div>
+          </a>
+          <a class="glass guide guide-insights" href="./insights.html">
+            <div class="guide-text">
+              <h3><span class="guide-index">04</span><span class="pair"><span lang="zh-CN">成长记录</span><span lang="en">Growth Records</span><span lang="ru">Прогресс</span></span></h3>
+              <p><span class="pair"><span lang="zh-CN">查看每月学习趋势，<br>对比各班学习情况。</span><span lang="en">Track monthly trends and compare class activity.</span><span lang="ru">Следите за динамикой по месяцам и сравнивайте группы.</span></span></p><span data-live-extra hidden></span>
+              <span class="visit"><span class="pair"><span lang="zh-CN">进入专页</span><span lang="en">Explore</span><span lang="ru">Перейти</span></span><svg class="forward" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span>
+            </div>
+            <div class="preview records-sample">
+              <div class="mini-total">
+                <strong data-archive-count></strong>
+                <span class="detail-scale"><span class="pair"><span lang="zh-CN">末段放大</span><span lang="en">End magnified</span><span lang="ru">Увеличено</span></span></span>
+              </div>
+              <span class="measure"><span class="pair"><span lang="zh-CN">全期已核验学习记录</span><span lang="en">Verified learning records</span><span lang="ru">Проверенные записи</span></span></span>
+              <svg viewBox="0 0 228 85" aria-hidden="true">
+                <defs>
+                  <linearGradient id="archive-stroke">
+                    <stop stop-color="#126b48"/><stop offset=".48" stop-color="#53a38a"/><stop offset=".96" stop-color="#d79734"/>
+                  </linearGradient>
+                  <linearGradient id="archive-wash" x2="0" y2="1">
+                    <stop stop-color="#76b699" stop-opacity=".26"/><stop offset="1" stop-color="#9fcdb3" stop-opacity=".03"/>
+                  </linearGradient>
+                </defs>
+                <path d="M19 62H209" stroke="#dae7de"/>
+                <path id="mini-area" fill="url(#archive-wash)"/>
+                <path id="mini-line" stroke="url(#archive-stroke)" fill="none" stroke-width="2.7" stroke-linecap="round"/>
+                <g id="mini-nodes"></g>
+              </svg>
+              <div class="mini-axis"><span class="pair"><span lang="zh-CN">6月</span><span lang="en">Jun</span><span lang="ru">Июн</span></span><span class="pair"><span lang="zh-CN">9月</span><span lang="en">Sep</span><span lang="ru">Сен</span></span><span class="pair"><span lang="zh-CN">12月</span><span lang="en">Dec</span><span lang="ru">Дек</span></span></div>
+            </div>
+          </a>
+        </div>
       </div>
     </section>
-
-    <section class="closing-statement" aria-label="ClassPro 教育愿景">
-      <span class="closing-mark" aria-hidden="true">✦</span>
-      <p>ClassPro 陪伴一个又一个的中文学习者，<br><strong>在万象纷呈里，生生不息。</strong></p>
-      <small lang="en">In a world of endless possibilities, ClassPro walks alongside Chinese learners as their learning continues to flourish.</small>
-    </section>
-
-    <section class="resource-panel" aria-labelledby="resource-heading">
-      <header class="resource-title">
-        <span aria-hidden="true">©</span>
-        <div><p class="cp-eyebrow">Information &amp; sources</p><h2 id="resource-heading">信息与资源说明</h2></div>
-      </header>
-      <div class="resource-grid">
-        <div><b>课程资源来源 / Sources</b><p>课程内容参考外语教学与研究出版社《新HSK教程 1》《新HSK教程 3》。</p><p lang="en">Course content references <i>New HSK Course 1</i> and <i>New HSK Course 3</i>, published by Foreign Language Teaching and Research Press.</p></div>
-        <div><b>版权说明 / Copyright</b><p>教材相关文字、编排及配套资源的版权归原作者与出版社所有；引用内容仅用于教学设计与课程实践，不替代正版教材。</p><p lang="en">Textbook rights remain with the authors and publisher. Referenced material supports teaching practice and does not replace licensed editions.</p></div>
-        <div><b>平台原创内容 / Original work</b><p>平台界面、交互逻辑、学习流程及自制图形由 Chinese ClassPro+ 项目设计与开发。</p><p lang="en">The interface, interaction design, learning flow, and original graphics are created for the Chinese ClassPro+ project.</p></div>
-      </div>
-    </section>
-
-    <footer class="home-footer">
-      <span>© 2026 Chinese ClassPro+. All rights reserved.</span>
-      <span>教师定义 · 学生生长 · 智能连接</span>
-    </footer>
   </main>
+  <footer class="site-footer"></footer>
 </body>
 </html>
