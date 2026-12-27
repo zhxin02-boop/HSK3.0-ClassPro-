@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="选择自主练习或新生入学分班测试，了解自己的汉语学习起点。">
+  <title>HSK 水平自测 | Chinese ClassPro+</title>
+  <link rel="stylesheet" href="assets/css/common.css">
+  <link rel="stylesheet" href="assets/css/self-test.css">
+  <script defer src="assets/js/site-config.js"></script>
+  <script defer src="assets/js/shared-shell.js"></script>
+  <script defer src="assets/js/self-test.js"></script>
+</head>
+<body data-page="self-test">
+  <header class="masthead"></header>
+  <div class="test-stage">
+    <svg class="wash" viewBox="0 0 1440 280" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="jade-mist" x1=".05" x2=".85" y2=".35">
+          <stop stop-color="#76ae9a" stop-opacity=".33"/>
+          <stop offset=".63" stop-color="#9ec7b5" stop-opacity=".14"/>
+          <stop offset="1" stop-color="#e6ebe0" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="gold-mist" x1="1" x2=".08" y2=".4">
+          <stop stop-color="#e0ad57" stop-opacity=".31"/>
+          <stop offset=".65" stop-color="#efce8e" stop-opacity=".15"/>
+          <stop offset="1" stop-color="#f4e8cf" stop-opacity="0"/>
+        </linearGradient>
+        <filter id="wash-grain" x="-20%" y="-50%" width="140%" height="220%" color-interpolation-filters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency=".012 .024" numOctaves="5" seed="3" result="grain"/>
+          <feDisplacementMap in="SourceGraphic" in2="grain" scale="86" xChannelSelector="R" yChannelSelector="G"/>
+          <feGaussianBlur stdDeviation="1.7"/>
+        </filter>
+      </defs>
+      <g filter="url(#wash-grain)">
+        <g fill="url(#jade-mist)">
+          <path d="M-70 28Q4 127 53 87T143 102Q203 188 292 153T418 163Q481 201 584 186T856 244V310H-70Z" opacity=".47"/>
+          <path d="M-70 113Q58 180 102 146T193 151Q273 180 342 155T470 185Q565 220 633 195T945 251V310H-70Z" opacity=".6"/>
+          <path d="M-70 226Q22 151 95 207T227 211Q313 155 409 215T730 229V330H-70Z"/>
+        </g>
+        <g fill="url(#gold-mist)">
+          <path d="M1500 13Q1421 92 1376 86T1292 105Q1262 152 1160 139T981 153Q892 227 810 187T561 247V320H1500Z" opacity=".38"/>
+          <path d="M1500 152Q1428 127 1366 166T1255 166Q1200 129 1117 177T968 202Q936 179 819 215T481 257V326H1500Z" opacity=".57"/>
+          <path d="M1500 187Q1450 144 1387 191T1238 213Q1136 155 1052 221T716 233V328H1500Z"/>
+        </g>
+      </g>
+    </svg>
+    <main class="container subpage">
+      <section class="test-entry" aria-labelledby="test-title">
+        <div class="test-heading">
+          <h1 class="pair" id="test-title" tabindex="-1"><span lang="zh-CN">HSK 水平自测</span><span lang="en">HSK Level Check</span><span lang="ru">Проверка уровня HSK</span></h1>
+          <p class="pair"><span lang="zh-CN">客观了解当前中文水平，为自主学习与入学分班提供依据</span><span lang="en">Find your starting point for independent study or class placement.</span><span lang="ru">Оцените свой китайский, чтобы выбрать программу для занятий или учебную группу.</span></p>
+        </div>
+        <div class="test-layout">
+          <section class="test-card glass practice" aria-labelledby="practice-title">
+            <div class="card-label">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5q5-2 9 1 4-3 9-1v14q-5-2-9 1-4-3-9-1zm9 1v14M6 9h3m-3 4h3M15 9h3m-3 4h3"/></svg>
+              <span class="pair"><span lang="zh-CN">自主学习</span><span lang="en">Self-study</span><span lang="ru">Самоподготовка</span></span>
+            </div>
+            <h2 id="practice-title" class="pair"><span lang="zh-CN">自主水平自测</span><span lang="en">Check your level</span><span lang="ru">Самопроверка</span></h2>
+            <p class="card-copy pair"><span lang="zh-CN">不限次数练习，快速了解当前水平与下一步学习方向</span><span lang="en">Practise as often as you like. Find out what you know and what to learn next.</span><span lang="ru">Проходите тест сколько угодно и узнайте, что стоит изучить дальше.</span></p>
+            <div class="card-body">
+              <div class="test-options" role="group" aria-labelledby="practice-title">
+                <button type="button" data-test="auto" aria-pressed="true" class="pair"><span lang="zh-CN">自适应定级</span><span lang="en">Adaptive</span><span lang="ru">Адаптивный</span></button>
+                <button type="button" data-test="1" aria-pressed="false">HSK 1</button>
+                <button type="button" data-test="3" aria-pressed="false">HSK 3</button>
+                <button type="button" data-test="4" aria-pressed="false">HSK 4</button>
+              </div>
+              <p class="duration">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                <span id="test-hint" role="status"></span>
+              </p>
+            </div>
+            <button type="button" class="test-primary" id="test-start">
+              <span class="pair"><span lang="zh-CN">开始自测</span><span lang="en">Start self-test</span><span lang="ru">Начать тест</span></span>
+              <svg class="forward" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
+            </button>
+          </section>
+          <form class="test-card glass placement" id="placement-form" aria-labelledby="placement-title" autocomplete="off" novalidate>
+            <div class="card-label">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5ZM6 11v6q6 4 12 0v-6m3-1v7"/></svg>
+              <span class="pair"><span lang="zh-CN">新生定级</span><span lang="en">New students</span><span lang="ru">Новым студентам</span></span>
+            </div>
+            <h2 id="placement-title" class="pair"><span lang="zh-CN">入学分班测试</span><span lang="en">Placement test</span><span lang="ru">Входной тест</span></h2>
+            <p class="card-copy pair"><span lang="zh-CN">面向未参加过官方 HSK 考试的学生，成绩作为分班参考依据</span><span lang="en">For students who have not taken the official HSK exam. Your result helps guide placement.</span><span lang="ru">Для тех, кто ещё не сдавал официальный экзамен HSK. Результат поможет подобрать группу.</span></p>
+            <div class="card-body inputs">
+              <label>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 5 0 0 1 16 0v2"/></svg>
+                <input type="text" id="student-name" required maxlength="90" autocomplete="off" aria-describedby="placement-error">
+              </label>
+              <label>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><circle cx="8" cy="11" r="2"/><path d="M5 16q3-4 6 0m3-6h5m-5 4h4"/></svg>
+                <input type="text" id="student-id" required maxlength="55" autocomplete="off" aria-describedby="placement-error">
+              </label>
+              <p id="placement-error" role="alert"></p>
+            </div>
+            <button type="submit" class="test-primary" id="placement-start">
+              <span class="pair"><span lang="zh-CN">进入分班测试</span><span lang="en">Start placement test</span><span lang="ru">Пройти входной тест</span></span>
+              <svg class="forward" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
+            </button>
+          </form>
+        </div>
+      </section>
+      <section class="session" aria-labelledby="session-title" hidden>
+        <div class="session-head">
+          <h1 tabindex="-1" id="session-title"></h1>
+          <button type="button" id="exit-test"></button>
+        </div>
+        <div class="glass exam">
+          <div class="exam-head">
+            <b id="question-type"></b>
+            <span id="test-count"></span>
+          </div>
+          <progress id="progress" aria-labelledby="test-count"></progress>
+          <p class="instruction" id="instruction"></p>
+          <p id="question" lang="zh-CN" tabindex="-1"><span id="question-before"></span><span class="blank-slot"><span id="fill"></span></span><span id="question-after"></span></p>
+          <div class="answers" role="group" aria-labelledby="instruction question"></div>
+          <div class="exam-bottom">
+            <button type="button" id="reset-answer"></button>
+            <button type="button" class="test-primary" id="next-question" disabled><span></span>
+              <svg class="forward" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="glass result" hidden>
+          <p id="identity" hidden></p>
+          <div class="result-score">
+            <div><p id="suggestion"></p><h2 id="suggested-level"></h2></div>
+            <div><p id="score-label"></p><h2 id="score"></h2></div>
+          </div>
+          <p id="recommendation"></p>
+          <nav class="next-links">
+            <a class="test-primary" id="go-map"></a>
+            <a class="secondary-action" id="go-booster" href="./booster.html"></a>
+          </nav>
+          <details id="review">
+            <summary></summary>
+            <p id="review-method"></p>
+            <ol></ol>
+          </details>
+          <div class="real-tests">
+            <a class="pair" href="./insights.html"><span lang="zh-CN">查看本机定级分布 →</span><span lang="en">Results on this device →</span><span lang="ru">Результаты на устройстве →</span></a>
+            <a data-link="hskSelfTest"></a>
+            <a data-link="hsk3Test"></a>
+          </div>
+        </div>
+        <p class="scope"></p>
+      </section>
+    </main>
+  </div>
+  <footer class="site-footer"></footer>
+</body>
+</html>
